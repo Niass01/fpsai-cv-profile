@@ -34,6 +34,8 @@
   };
 </script>
 <style>
+  /* desktop-sizing: on laptops/desktops render at 75%, the scale Niass designs at. Phones and tablets stay at 100%. */
+  @media (min-width: 1024px) { html { zoom: 0.75; } }
   html { scroll-behavior: smooth; }
   body {
     background:#0A0A0A;
@@ -85,7 +87,7 @@
 <!-- Top bar -->
 <header class="sticky top-0 z-40 bg-bg/90 backdrop-blur border-b border-border">
   <div class="px-6 lg:px-10 h-16 flex items-center justify-between">
-    <a href="#top" class="font-mono text-sm tracking-[0.1em] text-ink hover:text-body active:opacity-80 transition-colors">Papaniass&nbsp;F</a>
+    <a href="#top" class="font-mono text-sm tracking-[0.1em] text-ink hover:text-body active:opacity-80 transition-colors">Niass</a>
     <nav class="hidden lg:flex items-center gap-7 font-mono text-[11px] tracking-[0.08em] uppercase text-muted">
       <a href="#what-we-do" class="hover:text-ink active:opacity-80 transition-colors">What we do</a>
       <a href="#where-applies" class="hover:text-ink active:opacity-80 transition-colors">Where it applies</a>
